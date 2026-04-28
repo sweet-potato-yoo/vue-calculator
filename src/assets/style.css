@@ -1,4 +1,14 @@
 .body, #body, body {
     margin: 0px;
     padding: 0px;
+    font-family: 'Roboto', sans-serif;
+}
+@font-face {
+    font-family: "Roboto", sans-serif;
+    src: url('../fonts/Roboto.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+#app {
+    font-family: 'Roboto', sans-serif !important;
 }
